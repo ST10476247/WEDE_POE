@@ -1,0 +1,99 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry – Atlético Sol</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">Atlético Sol</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="club.html">Club</a></li>
+                <li><a href="player.html">Players</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="enquiry.html" class="active">Enquiry</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <section class="hero small-hero">
+        <div class="hero-content">
+            <h1>Enquiry Form</h1>
+            <p>Ask about our services, sponsorships, or joining the club.</p>
+        </div>
+    </section>
+
+  
+    <section class="form-section">
+        <h2>Send Us an Enquiry</h2>
+
+        <form id="enquiryForm" action="mailto:club@atleticosol.co.za" method="POST">
+            
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="service">Enquiry Type:</label>
+            <select id="service" required>
+                <option value="">-- Select an Option --</option>
+                <option value="Sponsorship">Sponsorship</option>
+                <option value="Volunteering">Volunteering</option>
+                <option value="Joining">Joining the Club</option>
+                <option value="Services">Club Services</option>
+            </select>
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn">Submit Enquiry</button>
+
+            <p id="form-status" class="status-msg"></p>
+        </form>
+    </section>
+
+    
+    <footer>
+        <p>© 2025 Atlético Sol Football Club. All Rights Reserved.</p>
+    </footer>
+
+    
+    <script>
+        document.getElementById('enquiryForm').addEventListener('submit', function (e) {
+            e.preventDefault(); // stop form from sending instantly
+
+            const name = document.getElementById('name');
+            const email = document.getElementById('email');
+            const service = document.getElementById('service');
+            const message = document.getElementById('message');
+            const status = document.getElementById('form-status');
+
+            if (!name.value.trim() || !email.value.trim() || !service.value || !message.value.trim()) {
+                status.textContent = "Please fill in all fields.";
+                status.style.color = "red";
+                return;
+            }
+
+            status.textContent = "Your enquiry has been submitted!";
+            status.style.color = "green";
+
+            // Simulate successful form submission
+            setTimeout(() => {
+                e.target.submit(); 
+            }, 800);
+        });
+    </script>
+
+</body>
+</html>

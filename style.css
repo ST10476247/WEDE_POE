@@ -1,0 +1,123 @@
+
+.hero {
+  background: url("Images/YouthPlayingSoccer.jpg") no-repeat center center/cover;
+  height: 90vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 50px;
+  margin: 20px 0;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-content button {
+  background: #0066cc;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.hero-content button:hover {
+  background: #004080;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background: url('../Images/bg.jpg') no-repeat center center/cover;
+}
+
+nav {
+  background: rgba(0,0,0,0.7);
+  padding: 15px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+nav ul li {
+  margin: 0 20px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a.active,
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+.hero {
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url('../Images/YouthPlayingSoccer.jpg') center/cover;
+}
+.hero h1 {
+  font-size: 3em;
+}
+.hero p {
+  font-size: 1.2em;
+}
+.btn {
+  background: #ffcc00;
+  color: #000;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.btn.secondary {
+  background: transparent;
+  border: 2px solid #ffcc00;
+  color: #fff;
+}
+
+section {
+  padding: 50px 10%;
+  text-align: center;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.card {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+footer {
+  background: rgba(0,0,0,0.7);
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
